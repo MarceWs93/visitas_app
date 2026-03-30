@@ -11,4 +11,4 @@ if __name__ == "__main__":
     # Se pasa la lógica a la interfaz (Inyección de dependencias)
     app = VisitaApp(root, servicio)
 
-    root.mainloop()
+    root.mainloop()  #fin
